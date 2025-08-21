@@ -17,3 +17,32 @@ publicDir = "dist"
 [[ports]]
 localPort = 5173
 externalPort = 80
+
+[workflows]
+
+[[workflows.workflow]]
+name = "NPM Outdated"
+mode = "sequential"
+author = 8210793
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npm outdated"
+
+[[workflows.workflow]]
+name = "npm install"
+mode = "sequential"
+author = 8210793
+
+[[workflows.workflow.tasks]]
+task = "packager.installForLanguage"
+args = "nodejs"
+
+[[workflows.workflow]]
+name = "storybook"
+mode = "sequential"
+author = 8210793
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npm run storybook"
