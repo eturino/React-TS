@@ -1,1 +1,31 @@
 @import 'tailwindcss';
+
+#root {
+  padding: 16px;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #DFE3E8;
+  padding: 24px;
+  gap: 24px;
+  border-radius: 16px;
+}
+
+.currencyInputContainer {
+  display: flex;
+  border: 2px solid #000;
+  border-radius: 16px;
+  height: 54px;
+  align-items: center;
+  padding: 16px;
+
+  .currencyName {
+    padding-inline-end: 8px;
+  }
+  
+  .currencyInput {
+    flex: 1;
+  }
+}
