@@ -1,12 +1,28 @@
+# Frontend Tech Interview
+
+Links:
+
+- [Figma design file](https://www.figma.com/design/IwDEjayfIdlvJHlAKSLcRH)
+
+## Exercise
+
+We have received a figma file from the design agency. We need to build a form that will create transfer item lines and add them to a list.
+
+First we want to have a discussion with the team (your interviewer(s)) clarifying any questions, the scope, approach, etc.
+
+Then we will proceed to implement the page with the form. We want to show the created Transfer Items into a list, which the designers have not included in the figma file (how would you design it?)
+
+### Hints
+
+- Ask as many clarifying questions as you want.
+- Think aloud: we want to see your thought process
+- The codebase have [MUI](https://mui.com/material-ui/getting-started/) and [TailwindCSS](https://tailwindcss.com/docs) installed.
+- Without using AI coding assistants, implement how you would in a real scenario
+- Component structure, theme, library vs custom, etc. Talk about your choices.
+- Storybook? Tests?
+
+
 ## Running React on Replit
-
-[React](https://reactjs.org/) is a popular JavaScript library for building user interfaces.
-
-[Vite](https://vitejs.dev/) is a blazing fast frontend build tool that includes features like Hot Module Reloading (HMR), optimized builds, and TypeScript support out of the box.
-
-Using the two in conjunction is one of the fastest ways to build a web app.
-
-### Getting Started
 - Hit run
 - Edit [App.tsx](#src/App.tsx) and watch it live update!
 
